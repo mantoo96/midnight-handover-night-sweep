@@ -13,3 +13,9 @@ Select EN for English, choose Lobby and start the sweep. Tap either photo to mar
 Install Node.js and run `npm ci`, then `npm run dev`. Use `npm run build` to generate the static site and standalone HTML in `dist/`. To run the browser tests, install Chromium with `npx playwright-core install chromium`, then run `npm test`.
 
 The published build lives in `docs/`. See [third-party notices](THIRD_PARTY_NOTICES.md).
+
+## Kiro and licensing
+
+- [Kiro review record](.kiro/REVIEW.md): what Kiro was asked to review and what the available sessions show.
+- [Project guidance for Kiro](.kiro/steering/night-sweep.md): checks for shared evidence, offline play and bilingual text.
+- [MIT License](LICENSE) for this project. Third-party components retain their [respective notices](THIRD_PARTY_NOTICES.md).
