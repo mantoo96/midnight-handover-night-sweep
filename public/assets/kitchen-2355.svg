@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-label="女巫厨房 · 23:55">
+<title>女巫厨房 · 23:55</title>
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#332a45"/><stop offset="1" stop-color="#5c3c55"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b97855"/><stop offset="1" stop-color="#70434b"/></linearGradient>
+ <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b36c"/><stop offset="1" stop-color="#a45653"/></linearGradient>
+ <pattern id="tile" width="52" height="26" patternUnits="userSpaceOnUse"><rect width="52" height="26" fill="#9d7170"/><path d="M0 0h52M0 25h52M0 0v26M26 0v26" fill="none" stroke="#744e5d" stroke-width="1.2" opacity=".7"/></pattern>
+ <pattern id="wallpaper" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="url(#wall)"/><path d="m15 7 2 4 4 1-4 1-2 4-2-4-4-1 4-1z" fill="#c17e83" opacity=".22"/></pattern>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+ <rect width="480" height="320" fill="#2b2138"/>
+ <rect width="480" height="224" fill="url(#wallpaper)"/>
+ <path d="M0 14h480" stroke="#e4aa76" stroke-width="4" opacity=".55"/>
+ <path d="M0 220h480v100H0z" fill="url(#tile)"/>
+ <path d="M0 221h480" stroke="#3d2b42" stroke-width="6"/>
+ <path d="M18 68h178v116H18z" fill="#412d45" stroke="#1f1a2a" stroke-width="3"/>
+ <path d="M25 75h164v7H25z" fill="#d29663"/><path d="M25 157h164v7H25z" fill="#d29663"/>
+ <path d="M38 83v73M74 83v73M110 83v73M146 83v73M182 83v73" stroke="#6a4653" stroke-width="2"/>
+ <g>
+  <path d="M51 65v18M89 64v19M127 65v18M165 64v19" stroke="#e3ad74" stroke-width="2"/>
+  <path d="M44 52h14l4 13H40zM82 52h14l4 13H78zM120 52h14l4 13h-20zM158 52h14l4 13h-20z" fill="#8ab19c" stroke="#3b3040" stroke-width="2"/>
+ </g>
+ <g>
+  <rect x="39" y="102" width="24" height="42" rx="5" fill="#dda867" stroke="#3e3041" stroke-width="2"/><path d="M43 112h16M43 120h16" stroke="#815064" stroke-width="2"/>
+  <rect x="76" y="95" width="26" height="49" rx="6" fill="#84ab9a" stroke="#3e3041" stroke-width="2"/><path d="M80 112h18" stroke="#ead093" stroke-width="2"/>
+  <rect x="113" y="105" width="25" height="39" rx="5" fill="#cf6e61" stroke="#3e3041" stroke-width="2"/><path d="M117 118h17" stroke="#f1cf92" stroke-width="2"/>
+  <rect x="149" y="98" width="26" height="46" rx="6" fill="#7d8faf" stroke="#3e3041" stroke-width="2"/><path d="M153 113h18" stroke="#e7c58d" stroke-width="2"/>
+ </g>
+ <path d="M207 39h78" stroke="#d49765" stroke-width="4"/><path d="M224 40v42m38-42v42" stroke="#d49765" stroke-width="2"/>
+ <path d="M215 78q27 11 54 0l-7 31h-40z" fill="#b8655f" stroke="#3a2b3d" stroke-width="2"/><path d="M224 88h36" stroke="#f0bd7a" stroke-width="2"/>
+ <g>
+  <path d="M28 191h178v42H28z" fill="url(#wood)" stroke="#2b2233" stroke-width="3"/><path d="M23 184h188v13H23z" fill="#d79363" stroke="#3d2e3c" stroke-width="3"/><path d="M42 233v42m147-42v42" stroke="#4b3340" stroke-width="8"/>
+  <path d="M75 174q21-13 42 0v18H75z" fill="#e4bd88" stroke="#483442" stroke-width="2"/>
+  <path d="M82 181h28m-25-7v-6m20 6v-6" stroke="#6d4550" stroke-width="2"/>
+  <g aria-label="配方卷轴"><path d="M76 169q23-8 48 0v24q-25 8-48 0z" fill="#eac58e" stroke="#453343" stroke-width="2"/><path d="M83 176h30m-30 7h22" stroke="#9c625e" stroke-width="2"/><path d="m111 178 3 3 6-7" fill="none" stroke="#6e9b81" stroke-width="2"/></g>
+ </g>
+ <g>
+  <ellipse cx="257" cy="220" rx="62" ry="18" fill="#352a3b" stroke="#201a29" stroke-width="3"/>
+  <path d="M198 215q7 69 59 69 52 0 59-69z" fill="url(#copper)" stroke="#2d2434" stroke-width="3"/>
+  <ellipse cx="257" cy="214" rx="59" ry="16" fill="#302739" stroke="#e3a366" stroke-width="3"/>
+  <path d="M204 228q-12 8-18-4m128 4q12 8 18-4" fill="none" stroke="#dda16a" stroke-width="5"/>
+  <g aria-label="锅中蒸汽"><path d="M235 197q-10-19 3-30 13-11 3-25m18 55q-10-19 3-30 13-11 3-25" fill="none" stroke="#b5d3b1" stroke-width="4"/><circle cx="224" cy="168" r="4" fill="#e4c384"/><circle cx="278" cy="153" r="5" fill="#e4c384"/></g>
+  <path d="M220 284h74" stroke="#271e2d" stroke-width="7"/>
+ </g>
+ <g>
+  <rect x="336" y="146" width="126" height="83" rx="4" fill="#6c4650" stroke="#2d2233" stroke-width="3"/><rect x="346" y="157" width="48" height="54" fill="#3a3348" stroke="#d89664" stroke-width="2"/><rect x="402" y="157" width="49" height="54" fill="#3a3348" stroke="#d89664" stroke-width="2"/>
+  <path d="M336 146h126v-10H336z" fill="#d28f60" stroke="#322537" stroke-width="3"/><path d="M360 229v44m78-44v44" stroke="#372739" stroke-width="8"/>
+  <path d="M359 175h22m-22 10h22m56-10h22m-22 10h22" stroke="#a67b83" stroke-width="2"/>
+ </g>
+ <g aria-label="墙上时钟"><circle cx="390" cy="67" r="25" fill="#d89b62" stroke="#2e2435" stroke-width="3"/><circle cx="390" cy="67" r="20" fill="#6f5667" stroke="#f0c388" stroke-width="2"/><path d="M390 67 379 59M390 67 389 52" stroke="#2d2436" stroke-width="3"/><circle cx="390" cy="67" r="3" fill="#f0c388"/></g>
+ <g>
+  <path d="M302 60q13-18 26 0l-5 33h-16z" fill="#849b82" stroke="#352b3d" stroke-width="2"/><path d="M311 62v30" stroke="#e3ae70" stroke-width="2"/>
+  <path d="M320 77q15-7 28 0" fill="none" stroke="#d98764" stroke-width="3"/>
+ </g>
+ <path d="M1 1h478v318H1z" fill="none" stroke="#201a2a" stroke-width="3"/>
+</g></svg>
